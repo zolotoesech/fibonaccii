@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Формула Фибоначчи</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="history.html">История</a>
+            <a href="formula.html">Формула</a>
+            <a href="nature.html">В природе</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>🧮 Формула и свойства</h1>
+        
+        <div class="card">
+            <h2>Рекуррентная формула</h2>
+            <p style="font-size: 1.5rem; text-align: center; font-weight: bold;">
+                Fₙ = Fₙ₋₁ + Fₙ₋₂
+            </p>
+            <p>где F₀ = 0, F₁ = 1</p>
+        </div>
+
+        <div class="card">
+            <h2>Формула Бине</h2>
+            <p>Позволяет вычислить n-е число Фибоначчи без предыдущих:</p>
+            <p style="font-size: 1.2rem; text-align: center; background: #f0f0f0; padding: 1rem; border-radius: 10px;">
+                Fₙ = (φⁿ - ψⁿ) / √5
+            </p>
+            <p>где φ (золотое сечение) = (1 + √5)/2 ≈ 1.618, ψ = (1 - √5)/2 ≈ -0.618</p>
+        </div>
+
+        <div class="card">
+            <h2>Интересные свойства</h2>
+            <ul>
+                <li>Сумма первых n чисел Фибоначчи = Fₙ₊₂ - 1</li>
+                <li>Каждое 3-е число чётное</li>
+                <li>Каждое 4-е число кратно 3</li>
+                <li>Каждое 5-е число кратно 5</li>
+                <li>Fₙ делится на Fₘ, если n делится на m</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 | <a href="#">Математика для всех</a></p>
+    </footer>
+</body>
+</html>

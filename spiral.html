@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Золотая спираль</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Γлавная</a>
+            <a href="history.html">История</a>
+            <a href="golden-ratio.html">Золотое сечение</a>
+            <a href="spiral.html">Золотая спираль</a>
+            <a href="examples.html">Примеры</a>
+            <a href="psychology.html">Психология</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Золотая спираль</h1>
+        
+        <div class="card">
+            <h2>Что такое золотая спираль?</h2>
+            <p>Золотая спираль — это логарифмическая спираль, которая строится на основе золотого прямоугольника. Она обладает уникальным свойством: при каждом повороте на 90° её радиус увеличивается в φ раз.</p>
+            
+            <div class="spiral-container">
+                <svg width="400" height="400" viewBox="0 0 400 400">
+                    <!-- Рисуем золотую спираль -->
+                    <path d="M200,200 L200,130 L270,130 L270,200 L340,200 L340,340 L200,340 L200,270 L130,270 L130,130 L270,130" 
+                          fill="none" stroke="#DAA520" stroke-width="2" stroke-dasharray="5,5"/>
+                    
+                    <!-- Четверти окружностей -->
+                    <path d="M200,200 Q200,130 270,130" fill="none" stroke="#F4A460" stroke-width="3"/>
+                    <path d="M270,130 Q340,130 340,200" fill="none" stroke="#F4A460" stroke-width="3"/>
+                    <path d="M340,200 Q340,340 200,340" fill="none" stroke="#F4A460" stroke-width="3"/>
+                    <path d="M200,340 Q130,340 130,200" fill="none" stroke="#F4A460" stroke-width="3"/>
+                    <path d="M130,200 Q130,130 270,130" fill="none" stroke="#F4A460" stroke-width="3"/>
+                    
+                    <!-- Центр -->
+                    <circle cx="200" cy="200" r="5" fill="#DAA520"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Как построить золотую спираль?</h2>
+<div style="text-align: center; margin: 30px 0;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Golden_spiral_in_rectanglesflip.png" 
+         style="max-width: 100%; height: auto; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+    <p style="font-style: italic; color: #7f6e5f; margin-top: 10px;">Золотая спираль, построенная на основе квадратов Фибоначчи</p>
+</div>
+            <ol class="examples-list">
+                <li>Начните с золотого прямоугольника (соотношение сторон φ:1)</li>
+                <li>Отрежьте от него квадрат — останется меньший золотой прямоугольник</li>
+                <li>Повторяйте этот процесс бесконечно</li>
+                <li>В каждом квадрате рисуйте четверть окружности</li>
+                <li>Соедините эти дуги — получится золотая спираль</li>
+            </ol>
+            
+            <p>Размеры квадратов соответствуют числам Фибоначчи: 1, 1, 2, 3, 5, 8, 13... Каждый следующий квадрат имеет сторону, равную сумме сторон двух предыдущих.</p>
+        </div>
+
+        <div class="card">
+            <h2>Свойства золотой спирали</h2>
+            <ul class="examples-list">
+                <li>Она не имеет границ — может раскручиваться бесконечно</li>
+                <li>При каждом повороте на 90° расстояние от центра увеличивается в φ раз</li>
+                <li>Форма спирали сохраняется при масштабировании</li>
+                <li>Это единственная логарифмическая спираль, которая не меняет своей формы при увеличении</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Математическое описание</h2>
+            <p>В полярных координатах золотая спираль задаётся уравнением:</p>
+            <div class="formula">
+                r = a · e^(b·θ)
+            </div>
+            <p>где b связано с золотым сечением: b = (ln φ) / (π/2) ≈ 0,306, а a — масштабный коэффициент.</p>
+            <p>Угол наклона касательной к радиус-вектору в любой точке спирали постоянен — это характерное свойство всех логарифмических спиралей.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 | Золотая спираль в математике и природе</p>
+    </footer>
+</body>
+</html>
